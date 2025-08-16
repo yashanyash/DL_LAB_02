@@ -1,0 +1,6 @@
+1. When the number of hidden nodes increases the network can learn more complex patterns.
+   Accuracy usually increases up to a point.
+
+2. The pattern is for very small hidden layers accuracy is low.
+   As hidden size increases, accuracy improves. 
+   Very large hidden layers may cause overfitting, so accuracy can fluctuate.
